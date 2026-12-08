@@ -1,0 +1,501 @@
+﻿Pathways,Pathways_rev2,pathway_10,pathway_20,pathways_to_remove2,pathways_F,keep,path_80
+HALLMARK_E2F_TARGETS,positive regulation of defense response,HALLMARK_MYC_TARGETS_V1,,Inflammatory bowel disease (IBD),MHC class I protein binding,HALLMARK_ALLOGRAFT_REJECTION,HALLMARK_DNA_REPAIR
+HALLMARK_MYC_TARGETS_V1,positive regulation of cell-cell adhesion,HALLMARK_G2M_CHECKPOINT,,mitochondrial translation,cell cycle DNA replication,HALLMARK_DNA_REPAIR,DNA biosynthetic process
+HALLMARK_G2M_CHECKPOINT,regulation of leukocyte cell-cell adhesion,positive regulation of T cell activation,,organelle fission,telomere maintenance via recombination,HALLMARK_TNFA_SIGNALING_VIA_NFKB,S phase
+HALLMARK_E2F_TARGETS,regulation of T cell activation,,,biological phase,mitotic recombination,Cytokine-cytokine receptor interaction,nucleoside monophosphate biosynthetic process
+cell division,cell division,,,organelle inner membrane,Mismatch repair,HALLMARK_IL2_STAT5_SIGNALING,lymphocyte mediated immunity
+RHO GTPases activate IQGAPs,RHO GTPases activate IQGAPs,regulation of T cell activation,lymphocyte activation,Fluid shear stress and atherosclerosis,mitotic cell cycle phase,positive regulation of leukocyte cell-cell adhesion,mitotic interphase
+M phase,M phase,regulation of leukocyte cell-cell adhesion,cell adhesion molecule binding,mitochondrial translational termination,cell cycle phase,positive regulation of interferon-gamma production,cell cycle phase transition
+cell cycle phase transition,cell cycle phase transition,regulation of leukocyte cell-cell adhesion,,Separation of Sister Chromatids,regulation of T cell activation,positive regulation of T cell activation,HALLMARK_TNFA_SIGNALING_VIA_NFKB
+Separation of Sister Chromatids,Separation of Sister Chromatids,regulation of T cell activation,,"transcriptional repressor activity, RNA polymerase II core promoter proximal region sequence-specific binding",regulation of leukocyte cell-cell adhesion,Cytokine-cytokine receptor interaction,Cytokine-cytokine receptor interaction
+myelin sheath,myelin sheath,regulation of cell-cell adhesion,,exocyst,regulation of leukocyte activation,positive regulation of cell-cell adhesion,telomere maintenance
+HALLMARK_MTORC1_SIGNALING,HALLMARK_MTORC1_SIGNALING,regulation of cell-cell adhesion,,side of membrane,Regulation of PTEN stability and activity,positive regulation of T cell activation,HALLMARK_MTORC1_SIGNALING
+extracellular matrix,extracellular matrix,regulation of lymphocyte activation,,Colorectal cancer,KEAP1-NFE2L2 pathway,regulation of lymphocyte activation,Presynaptic phase of homologous DNA pairing and strand exchange
+alpha-beta T cell activation,alpha-beta T cell activation,regulation of lymphocyte activation,,Prostate cancer,mitochondrial translational elongation,positive regulation of cell-cell adhesion,telomere organization
+MHC protein binding,MHC protein binding,establishment of protein localization to endoplasmic reticulum,,tethering complex,SCF(Skp2)-mediated degradation of p27/p21,regulation of lymphocyte activation,PCNA-Dependent Long Patch Base Excision Repair
+,,Peptide chain elongation,Response of EIF2AK4 (GCN2) to amino acid deficiency,Golgi vesicle transport,translational termination,HALLMARK_IL2_STAT5_SIGNALING,adaptive immune response
+GTP hydrolysis and joining of the 60S ribosomal subunit,GTP hydrolysis and joining of the 60S ribosomal subunit,"Ribosome, eukaryotes",Nonsense Mediated Decay (NMD) independent of the Exon Junction Complex (EJC),Glycogen synthesis,Fc receptor signaling pathway,positive regulation of leukocyte cell-cell adhesion,Activation of the pre-replicative complex
+Nonsense Mediated Decay (NMD) enhanced by the Exon Junction Complex (EJC),Nonsense Mediated Decay (NMD) enhanced by the Exon Junction Complex (EJC),Viral mRNA Translation,cotranslational protein targeting to membrane,regulation of microtubule-based movement,Cross-presentation of soluble exogenous antigens (endosomes),Autodegradation of Cdh1 by Cdh1:APC/C,Antigen processing and presentation
+viral transcription,viral transcription,regulation of cell activation,regulation of leukocyte proliferation,cell leading edge,"Gluconeogenesis, oxaloacetate => fructose-6P",positive regulation of leukocyte activation,interphase
+,,regulation of leukocyte activation,protein targeting to ER,nuclear division,,regulation of cell killing,"nucleotide-excision repair, DNA gap filling"
+GTP hydrolysis and joining of the 60S ribosomal subunit,GTP hydrolysis and joining of the 60S ribosomal subunit,Eukaryotic Translation Termination,,phospholipid metabolic process,Mitochondrial translation elongation,"hydrolase activity, hydrolyzing O-glycosyl compounds",Impaired BRCA2 binding to RAD51
+Nonsense Mediated Decay (NMD) enhanced by the Exon Junction Complex (EJC),Nonsense Mediated Decay (NMD) enhanced by the Exon Junction Complex (EJC),Selenocysteine synthesis,Formation of a pool of free 40S subunits,anaphase,Mitochondrial translation initiation,positive regulation of leukocyte activation,DNA recombination
+"nuclear-transcribed mRNA catabolic process, nonsense-mediated decay","nuclear-transcribed mRNA catabolic process, nonsense-mediated decay",protein localization to endoplasmic reticulum,Response of EIF2AK4 (GCN2) to amino acid deficiency,regulation of hormone levels,MAPK6/MAPK4 signaling,"hydrolase activity, acting on glycosyl bonds",Gap-filling DNA repair synthesis and ligation in GG-NER
+serine family amino acid metabolic process,serine family amino acid metabolic process,,L13a-mediated translational silencing of Ceruloplasmin expression,odontogenesis,Ubiquitin-dependent degradation of Cyclin D,protein localization to membrane,Processing of DNA double-strand break ends
+Epstein-Barr virus infection,Epstein-Barr virus infection,Peptide chain elongation,,renal tubule development,cell-cell adhesion,protein complex localization,mitotic cell cycle phase transition
+Fluid shear stress and atherosclerosis,Fluid shear stress and atherosclerosis,"Ribosome, eukaryotes",Nonsense Mediated Decay (NMD) enhanced by the Exon Junction Complex (EJC),G-protein coupled peptide receptor activity,regulation of TOR signaling,establishment of protein localization to plasma membrane,HALLMARK_IL2_STAT5_SIGNALING
+negative regulation of cell activation,negative regulation of cell activation,Viral mRNA Translation,,glycerolipid metabolic process,"Gluconeogenesis, oxaloacetate => fructose-6P",phospholipid metabolic process,positive regulation of leukocyte cell-cell adhesion
+viral gene expression,viral gene expression,,,establishment of protein localization to plasma membrane,establishment of protein localization to membrane,HALLMARK_IL2_STAT5_SIGNALING,HDR through Single Strand Annealing (SSA)
+,L13a-mediated translational silencing of Ceruloplasmin expression,HALLMARK_E2F_TARGETS,L13a-mediated translational silencing of Ceruloplasmin expression,mitochondrial inner membrane,,positive regulation of interferon-gamma production,positive regulation of interferon-gamma production
+GTP hydrolysis and joining of the 60S ribosomal subunit,GTP hydrolysis and joining of the 60S ribosomal subunit,,GTP hydrolysis and joining of the 60S ribosomal subunit,transport vesicle membrane,,phospholipid biosynthetic process,T cell activation
+negative regulation of intracellular signal transduction,negative regulation of intracellular signal transduction,,SRP-dependent cotranslational protein targeting to membrane,exocytic vesicle,,glycerophospholipid metabolic process,HDR through Homologous Recombination (HRR)
+translational initiation,translational initiation,,,cAMP binding,cGMP-PKG signaling pathway,glycerolipid biosynthetic process,replication fork
+structural constituent of ribosome,structural constituent of ribosome,Selenocysteine synthesis,Nonsense Mediated Decay (NMD) enhanced by the Exon Junction Complex (EJC),tethering complex,,regulation of lymphocyte proliferation,positive regulation of T cell activation
+cell cycle phase transition,cell cycle phase transition,regulation of leukocyte activation,"nuclear-transcribed mRNA catabolic process, nonsense-mediated decay","transcription factor activity, RNA polymerase II core promoter proximal region sequence-specific binding",receptor tyrosine kinase binding,HALLMARK_DNA_REPAIR,external side of plasma membrane
+multi-organism metabolic process,multi-organism metabolic process,regulation of cell activation,,"transcription factor activity, RNA polymerase II core promoter proximal region sequence-specific binding",regulation of plasma membrane organization,regulation of mononuclear cell proliferation,Cytokine-cytokine receptor interaction
+Regulation of expression of SLITs and ROBOs,Regulation of expression of SLITs and ROBOs,,,"transcriptional repressor activity, RNA polymerase II transcription regulatory region sequence-specific binding",regulation of cytokinesis,HALLMARK_DNA_REPAIR,positive regulation of cell-cell adhesion
+multi-organism metabolic process,multi-organism metabolic process,,,,B-WICH complex positively regulates rRNA expression,positive regulation of interferon-gamma production,regulation of inflammatory response
+myelin sheath,myelin sheath,,,regulation of cell activation,negative regulation of cellular protein localization,regulation of cell killing,positive regulation of T cell activation
+Regulation of expression of SLITs and ROBOs,Regulation of expression of SLITs and ROBOs,,L13a-mediated translational silencing of Ceruloplasmin expression,regulation of cell-cell adhesion,odontogenesis of dentin-containing tooth,establishment of protein localization to plasma membrane,regulation of lymphocyte activation
+response to molecule of bacterial origin,response to molecule of bacterial origin,,,,cytochrome complex,Cytokine-cytokine receptor interaction,positive regulation of cell-cell adhesion
+HALLMARK_MYC_TARGETS_V1,,,,DNA replication,cell cycle phase,regulation of mononuclear cell proliferation,response to molecule of bacterial origin
+viral transcription,viral transcription,,,MHC protein binding,regulation of leukocyte proliferation,HALLMARK_TNFA_SIGNALING_VIA_NFKB,regulation of lymphocyte activation
+"nuclear-transcribed mRNA catabolic process, nonsense-mediated decay","nuclear-transcribed mRNA catabolic process, nonsense-mediated decay",,,Activation of ATR in response to replication stress,vesicle-mediated transport to the plasma membrane,protein localization to plasma membrane,HALLMARK_IL2_STAT5_SIGNALING
+external side of plasma membrane,external side of plasma membrane,,single organism cell adhesion,DNA-dependent DNA replication,,HALLMARK_TNFA_SIGNALING_VIA_NFKB,positive regulation of leukocyte cell-cell adhesion
+"Ribosome, eukaryotes","Ribosome, eukaryotes",,,RND3 GTPase cycle,,Cytokine-cytokine receptor interaction,Autodegradation of Cdh1 by Cdh1:APC/C
+Viral mRNA Translation,Viral mRNA Translation,,,RND1 GTPase cycle,,protein localization to membrane,positive regulation of leukocyte activation
+Selenocysteine synthesis,Selenocysteine synthesis,,positive regulation of leukocyte cell-cell adhesion,RND2 GTPase cycle,,regulation of cell killing,regulation of MAP kinase activity
+Nonsense Mediated Decay (NMD) independent of the Exon Junction Complex (EJC),Nonsense Mediated Decay (NMD) independent of the Exon Junction Complex (EJC),,,positive regulation of protein complex disassembly,DNA replication,regulation of mononuclear cell proliferation,response to lipopolysaccharide
+"Ribosome, eukaryotes","Ribosome, eukaryotes",,positive regulation of leukocyte activation,cell division,MHC protein binding,regulation of lymphocyte proliferation,myeloid cell activation involved in immune response
+Viral mRNA Translation,Viral mRNA Translation,,cotranslational protein targeting to membrane,RHO GTPases activate IQGAPs,,regulation of lymphocyte proliferation,S phase
+Pathways in cancer,Pathways in cancer,,protein targeting to ER,M phase,DNA-dependent DNA replication,protein localization to plasma membrane,APC/C:Cdc20 mediated degradation of Securin
+Formation of a pool of free 40S subunits,Formation of a pool of free 40S subunits,,positive regulation of cell-cell adhesion,cell cycle phase transition,mitochondrial translation,regulation of lymphocyte activation,myeloid leukocyte activation
+Response of EIF2AK4 (GCN2) to amino acid deficiency,Response of EIF2AK4 (GCN2) to amino acid deficiency,,positive regulation of cell activation,Separation of Sister Chromatids,biological phase,positive regulation of cell-cell adhesion,cytokine receptor binding
+Selenocysteine synthesis,Selenocysteine synthesis,,,myelin sheath,cell division,HALLMARK_IL2_STAT5_SIGNALING,positive regulation of lymphocyte activation
+Nonsense Mediated Decay (NMD) independent of the Exon Junction Complex (EJC),Nonsense Mediated Decay (NMD) independent of the Exon Junction Complex (EJC),,Response of EIF2AK4 (GCN2) to amino acid deficiency,HALLMARK_MTORC1_SIGNALING,Inflammatory bowel disease (IBD),"hydrolase activity, acting on glycosyl bonds",HALLMARK_INTERFERON_GAMMA_RESPONSE
+side of membrane,side of membrane,,viral transcription,extracellular matrix,regulation of cell activation,positive regulation of leukocyte cell-cell adhesion,positive regulation of cell activation
+Formation of a pool of free 40S subunits,Formation of a pool of free 40S subunits,,cell adhesion molecule binding,alpha-beta T cell activation,anaphase,positive regulation of T cell activation,AUF1 (hnRNP D0) binds and destabilizes mRNA
+Response of EIF2AK4 (GCN2) to amino acid deficiency,Response of EIF2AK4 (GCN2) to amino acid deficiency,,,MHC protein binding,organelle fission,Autodegradation of Cdh1 by Cdh1:APC/C,regulation of cell killing
+cytosolic ribosome,cytosolic ribosome,,,Mitochondrial translation termination,M phase,HALLMARK_TNFA_SIGNALING_VIA_NFKB,positive regulation of MAPK cascade
+SRP-dependent cotranslational protein targeting to membrane,SRP-dependent cotranslational protein targeting to membrane,,,GTP hydrolysis and joining of the 60S ribosomal subunit,nuclear division,protein complex localization,positive regulation of lymphocyte activation
+Ribosome,Ribosome,,,Nonsense Mediated Decay (NMD) enhanced by the Exon Junction Complex (EJC),mitochondrial inner membrane,glycerophospholipid metabolic process,Cdc20:Phospho-APC/C mediated degradation of Cyclin A
+single organism cell adhesion,single organism cell adhesion,,SRP-dependent cotranslational protein targeting to membrane,viral transcription,regulation of cell-cell adhesion,phospholipid metabolic process,CDK-mediated phosphorylation and removal of Cdc6
+protein targeting to membrane,protein targeting to membrane,,single organism cell adhesion,,organelle inner membrane,protein localization to membrane,negative regulation of ubiquitin-protein ligase activity involved in mitotic cell cycle
+regulation of binding,regulation of binding,,positive regulation of lymphocyte activation,GTP hydrolysis and joining of the 60S ribosomal subunit,Fluid shear stress and atherosclerosis,HALLMARK_DNA_REPAIR,cellular protein complex disassembly
+establishment of protein localization to endoplasmic reticulum,establishment of protein localization to endoplasmic reticulum,,cotranslational protein targeting to membrane,Nonsense Mediated Decay (NMD) enhanced by the Exon Junction Complex (EJC),mitochondrial translational termination,protein complex localization,RHO GTPases activate IQGAPs
+side of membrane,side of membrane,,,"nuclear-transcribed mRNA catabolic process, nonsense-mediated decay",Separation of Sister Chromatids,protein localization to plasma membrane,regulation of ubiquitin-protein ligase activity involved in mitotic cell cycle
+Response of EIF2AK4 (GCN2) to amino acid deficiency,Response of EIF2AK4 (GCN2) to amino acid deficiency,,,serine family amino acid metabolic process,Mitochondrial translation termination,protein complex localization,positive regulation of innate immune response
+cell adhesion molecule binding,cell adhesion molecule binding,,positive regulation of leukocyte activation,Epstein-Barr virus infection,"transcriptional repressor activity, RNA polymerase II core promoter proximal region sequence-specific binding",positive regulation of T cell activation,APC/C:Cdh1 mediated degradation of Cdc20 and other APC/C:Cdh1 targeted proteins in late mitosis/early G1
+ribosomal subunit,ribosomal subunit,,L13a-mediated translational silencing of Ceruloplasmin expression,Fluid shear stress and atherosclerosis,Proteasome,positive regulation of leukocyte cell-cell adhesion,organellar ribosome
+Formation of a pool of free 40S subunits,Formation of a pool of free 40S subunits,,positive regulation of cell activation,negative regulation of cell activation,immune response-regulating cell surface receptor signaling pathway,glycerophospholipid metabolic process,T cell costimulation
+Viral mRNA Translation,Viral mRNA Translation,,GTP hydrolysis and joining of the 60S ribosomal subunit,viral gene expression,RND3 GTPase cycle,positive regulation of leukocyte activation,peptidase complex
+regulation of cell-cell adhesion,regulation of cell-cell adhesion,,SRP-dependent cotranslational protein targeting to membrane,,,glycerolipid biosynthetic process,Oxidative phosphorylation
+regulation of lymphocyte activation,regulation of lymphocyte activation,,,GTP hydrolysis and joining of the 60S ribosomal subunit,"transcriptional repressor activity, RNA polymerase II transcription regulatory region sequence-specific binding",positive regulation of leukocyte activation,positive regulation of leukocyte proliferation
+regulation of cell activation,regulation of cell activation,,Nonsense Mediated Decay (NMD) independent of the Exon Junction Complex (EJC),negative regulation of intracellular signal transduction,exocyst,"hydrolase activity, hydrolyzing O-glycosyl compounds",positive regulation of ubiquitin-protein ligase activity involved in regulation of mitotic cell cycle transition
+Eukaryotic Translation Termination,Eukaryotic Translation Termination,,positive regulation of cell activation,translational initiation,side of membrane,positive regulation of cell-cell adhesion,"hydrolase activity, hydrolyzing O-glycosyl compounds"
+positive regulation of leukocyte activation,positive regulation of leukocyte activation,,cell adhesion molecule binding,structural constituent of ribosome,Colorectal cancer,protein localization to membrane,HALLMARK_INTERFERON_ALPHA_RESPONSE
+cotranslational protein targeting to membrane,cotranslational protein targeting to membrane,,Formation of a pool of free 40S subunits,cell cycle phase transition,Prostate cancer,positive regulation of interferon-gamma production,natural killer cell activation
+lymphocyte activation,lymphocyte activation,,positive regulation of cell-cell adhesion,multi-organism metabolic process,cell division,regulation of lymphocyte activation,positive regulation of defense response
+lymphocyte differentiation,lymphocyte differentiation,,,Regulation of expression of SLITs and ROBOs,RND1 GTPase cycle,establishment of protein localization to plasma membrane,response to bacterium
+regulation of inflammatory response,regulation of inflammatory response,,positive regulation of leukocyte cell-cell adhesion,multi-organism metabolic process,RND2 GTPase cycle,Autodegradation of Cdh1 by Cdh1:APC/C,lymphocyte costimulation
+response to lipopolysaccharide,response to lipopolysaccharide,,positive regulation of lymphocyte activation,myelin sheath,"transcription factor activity, RNA polymerase II core promoter proximal region sequence-specific binding",glycerolipid biosynthetic process,mitotic interphase
+lymphocyte activation,lymphocyte activation,,protein targeting to ER,Regulation of expression of SLITs and ROBOs,cell adhesion molecule binding,phospholipid metabolic process,Non-alcoholic fatty liver disease (NAFLD)
+lymphocyte differentiation,lymphocyte differentiation,,,response to molecule of bacterial origin,tethering complex,phospholipid metabolic process,spindle
+regulation of inflammatory response,regulation of inflammatory response,,cell adhesion molecule binding,HALLMARK_MYC_TARGETS_V1,cytokine activity,Autodegradation of Cdh1 by Cdh1:APC/C,RHO GTPases Activate Formins
+response to lipopolysaccharide,response to lipopolysaccharide,,positive regulation of leukocyte activation,viral transcription,M phase,protein localization to plasma membrane,negative regulation of ubiquitin protein ligase activity
+T cell activation,T cell activation,,side of membrane,"nuclear-transcribed mRNA catabolic process, nonsense-mediated decay",Colorectal cancer,regulation of cell killing,immune response-regulating signaling pathway
+regulation of innate immune response,regulation of innate immune response,,Nonsense Mediated Decay (NMD) enhanced by the Exon Junction Complex (EJC),external side of plasma membrane,biological phase,glycerophospholipid metabolic process,cadherin binding
+positive regulation of lymphocyte activation,positive regulation of lymphocyte activation,,positive regulation of leukocyte cell-cell adhesion,"Ribosome, eukaryotes",Golgi vesicle transport,phospholipid biosynthetic process,Cell adhesion molecules (CAMs)
+positive regulation of cell activation,positive regulation of cell activation,,cell cycle phase transition,Viral mRNA Translation,Glycogen synthesis,"hydrolase activity, acting on glycosyl bonds",monocarboxylic acid metabolic process
+,,,Nonsense Mediated Decay (NMD) independent of the Exon Junction Complex (EJC),Selenocysteine synthesis,MHC protein binding,regulation of mononuclear cell proliferation,anaphase-promoting complex-dependent catabolic process
+,,,cytosolic ribosome,Nonsense Mediated Decay (NMD) independent of the Exon Junction Complex (EJC),regulation of microtubule-based movement,regulation of lymphocyte proliferation,Assembly of the pre-replicative complex
+,,,positive regulation of cell-cell adhesion,"Ribosome, eukaryotes",cell leading edge,establishment of protein localization to plasma membrane,growth factor receptor binding
+,,,Ribosome,Viral mRNA Translation,Separation of Sister Chromatids,phospholipid biosynthetic process,cellular response to lipid
+,,,positive regulation of lymphocyte activation,Pathways in cancer,mitochondrial translation,phospholipid biosynthetic process,small molecule biosynthetic process
+,,,Response of EIF2AK4 (GCN2) to amino acid deficiency,Formation of a pool of free 40S subunits,Mitochondrial translation termination,glycerolipid biosynthetic process,ficolin-1-rich granule
+,,,,Response of EIF2AK4 (GCN2) to amino acid deficiency,mitochondrial translational termination,,mitochondrial large ribosomal subunit
+,,,,Selenocysteine synthesis,nuclear division,,ventricular cardiac muscle cell development
+,,,,Nonsense Mediated Decay (NMD) independent of the Exon Junction Complex (EJC),"transcription factor activity, RNA polymerase II core promoter proximal region sequence-specific binding",,axonogenesis
+,,,cotranslational protein targeting to membrane,side of membrane,,,positive regulation of ubiquitin-protein transferase activity
+,,,protein targeting to ER,Formation of a pool of free 40S subunits,positive regulation of TOR signaling,,Regulation of activated PAK-2p34 by proteasome mediated degradation
+,,,cell division,Response of EIF2AK4 (GCN2) to amino acid deficiency,exocytic vesicle,,positive regulation of cell adhesion
+,,,,cytosolic ribosome,anaphase,,coenzyme metabolic process
+,,,,SRP-dependent cotranslational protein targeting to membrane,cAMP binding,,cell projection morphogenesis
+,,,lymphocyte activation,Ribosome,regulation of hormone levels,,proteasome complex
+,,,,single organism cell adhesion,odontogenesis,,HALLMARK_G2M_CHECKPOINT
+,,,Nonsense Mediated Decay (NMD) enhanced by the Exon Junction Complex (EJC),protein targeting to membrane,renal tubule development,,negative regulation of ubiquitin-protein transferase activity
+,,,regulation of leukocyte proliferation,regulation of binding,Activation of ATR in response to replication stress,,positive regulation of ubiquitin protein ligase activity
+,,,viral transcription,establishment of protein localization to endoplasmic reticulum,positive regulation of protein complex disassembly,,energy derivation by oxidation of organic compounds
+,,,,side of membrane,regulation of interferon-gamma production,,organellar large ribosomal subunit
+,,,"nuclear-transcribed mRNA catabolic process, nonsense-mediated decay",Response of EIF2AK4 (GCN2) to amino acid deficiency,lymphocyte activation,,regulation of innate immune response
+,,,,cell adhesion molecule binding,G-protein coupled peptide receptor activity,,lipoxygenase pathway
+,,,,ribosomal subunit,adherens junction organization,,G2/M Checkpoints
+,,,,Formation of a pool of free 40S subunits,glycosaminoglycan biosynthetic process,,Regulation of ornithine decarboxylase (ODC)
+,,,positive regulation of cell activation,Viral mRNA Translation,proteoglycan metabolic process,,Vpu mediated degradation of CD4
+,,,positive regulation of leukocyte cell-cell adhesion,regulation of cell-cell adhesion,single organism cell adhesion,,protein complex disassembly
+,,,regulation of leukocyte proliferation,regulation of lymphocyte activation,,,Adherens junction
+,,,,regulation of cell activation,G-protein coupled chemoattractant receptor activity,,endopeptidase complex
+,,,,Eukaryotic Translation Termination,transport vesicle membrane,,UCH proteinases
+,,,,positive regulation of leukocyte activation,,,Autodegradation of the E3 ubiquitin ligase COP1
+,,,,cotranslational protein targeting to membrane,G-protein coupled peptide receptor activity,,positive regulation of T cell proliferation
+,,,positive regulation of cell-cell adhesion,lymphocyte activation,glycerolipid metabolic process,,translational elongation
+,,,positive regulation of lymphocyte activation,lymphocyte differentiation,glycosaminoglycan biosynthetic process,,positive regulation of mononuclear cell proliferation
+,,,,regulation of inflammatory response,glycerolipid metabolic process,,EML4 and NUDC in mitotic spindle formation
+,,,single organism cell adhesion,response to lipopolysaccharide,RAB geranylgeranylation,,interphase
+,,,,lymphocyte activation,transport vesicle membrane,,Th1 and Th2 cell differentiation
+,,,positive regulation of leukocyte activation,lymphocyte differentiation,negative regulation of B cell proliferation,,Condensation of Prometaphase Chromosomes
+,,,,regulation of inflammatory response,chemokine receptor activity,,oxidoreduction coenzyme metabolic process
+,,,Fluid shear stress and atherosclerosis,response to lipopolysaccharide,negative regulation of B cell activation,,Pyruvate metabolism
+,,,,T cell activation,HALLMARK_E2F_TARGETS,,positive regulation of leukocyte activation
+,,,,regulation of innate immune response,HALLMARK_MYC_TARGETS_V1,,cell part morphogenesis
+,,,,positive regulation of lymphocyte activation,regulation of B cell proliferation,,pyruvate metabolic process
+,,,,positive regulation of cell activation,,,substantia nigra development
+,,,lymphocyte activation,Proteasome,,,axon development
+,,,regulation of inflammatory response,"hydrolase activity, hydrolyzing O-glycosyl compounds",,,single organismal cell-cell adhesion
+,,,,,,,The role of GTSE1 in G2/M progression after G2 checkpoint
+,,,,,,,lymphocyte differentiation
+,,,,,,,natural killer cell activation
+,,,,,,,endopeptidase inhibitor activity
+,,,negative regulation of intracellular signal transduction,,,,RHO GTPases activate IQGAPs
+,,,regulation of mononuclear cell proliferation,,,,mitotic cell cycle phase transition
+,,,regulation of leukocyte proliferation,,,,RHO GTPases Activate Formins
+,,,,,,,positive regulation of cell activation
+,,,,,,,"hydrolase activity, acting on glycosyl bonds"
+,,,,,,,HALLMARK_INFLAMMATORY_RESPONSE
+,,,,,,,cofactor metabolic process
+,,,,,,,gluconeogenesis
+,,,,,,,protein localization to membrane
+,,,,,,,chromosome segregation
+,,,,,,,leukocyte differentiation
+,,,,,,,Antigen processing and presentation
+,,,,,,,cell cycle phase transition
+,,,,,,,Gluconeogenesis
+,,,,,,,Biosynthesis of amino acids
+,,,,,,,HALLMARK_ALLOGRAFT_REJECTION
+,,,,,,,HALLMARK_INTERFERON_GAMMA_RESPONSE
+,,,,,,,sister chromatid segregation
+,,,,,,,negative regulation of extrinsic apoptotic signaling pathway via death domain receptors
+,,,,,,,protein complex localization
+,,,,,,,extrinsic component of plasma membrane
+,,,,,,,adaptive immune response
+,,,,,,,"RNA polymerase II transcription factor activity, sequence-specific DNA binding"
+,,,,,,,establishment of protein localization to plasma membrane
+,,,,,,,Biosynthesis of amino acids
+,,,,,,,mitotic sister chromatid segregation
+,,,,,,,The role of GTSE1 in G2/M progression after G2 checkpoint
+,,,,,,,positive regulation of cell adhesion
+,,,,,,,NAD metabolic process
+,,,,,,,Resolution of Sister Chromatid Cohesion
+,,,,,,,fatty-acyl-CoA metabolic process
+,,,,,,,Salmonella infection
+,,,,,,,pyridine nucleotide metabolic process
+,,,,,,,monosaccharide biosynthetic process
+,,,,,,,HALLMARK_G2M_CHECKPOINT
+,,,,,,,cellular protein complex disassembly
+,,,,,,,external side of plasma membrane
+,,,,,,,neural nucleus development
+,,,,,,,beta-catenin-TCF complex assembly
+,,,,,,,positive regulation of growth
+,,,,,,,regulation of cell division
+,,,,,,,leading edge membrane
+,,,,,,,main axon
+,,,,,,,growth factor receptor binding
+,,,,,,,Longevity regulating pathway
+,,,,,,,phospholipid metabolic process
+,,,,,,,HALLMARK_IL2_STAT5_SIGNALING
+,,,,,,,positive regulation of interferon-gamma production
+,,,,,,,Condensation of Prometaphase Chromosomes
+,,,,,,,positive regulation of defense response
+,,,,,,,regulation of mesenchymal cell proliferation
+,,,,,,,lymphocyte mediated immunity
+,,,,,,,protein complex disassembly
+,,,,,,,small molecule biosynthetic process
+,,,,,,,tissue morphogenesis
+,,,,,,,"RNA polymerase II transcription factor activity, sequence-specific DNA binding"
+,,,,,,,external side of plasma membrane
+,,,,,,,RHO GTPases Activate Formins
+,,,,,,,cytokine receptor activity
+,,,,,,,phospholipid biosynthetic process
+,,,,,,,main axon
+,,,,,,,vacuolar lumen
+,,,,,,,cell cycle phase transition
+,,,,,,,positive regulation of smooth muscle cell proliferation
+,,,,,,,peroxisome organization
+,,,,,,,monosaccharide biosynthetic process
+,,,,,,,regulation of cardiac muscle cell differentiation
+,,,,,,,glycerophospholipid metabolic process
+,,,,,,,glycerolipid biosynthetic process
+,,,,,,,anaphase-promoting complex-dependent catabolic process
+,,,,,,,positive regulation of axon extension
+,,,,,,,mitochondrial calcium ion homeostasis
+,,,,,,,neural nucleus development
+,,,,,,,cell cycle arrest
+,,,,,,,regulation of lymphocyte proliferation
+,,,,,,,Resolution of Sister Chromatid Cohesion
+,,,,,,,HALLMARK_DNA_REPAIR
+,,,,,,,microtubule cytoskeleton organization
+,,,,,,,HALLMARK_G2M_CHECKPOINT
+,,,,,,,protein tyrosine kinase binding
+,,,,,,,RHO GTPases Activate ROCKs
+,,,,,,,cilium
+,,,,,,,neuron projection membrane
+,,,,,,,ciliary basal body
+,,,,,,,regulation of mononuclear cell proliferation
+,,,,,,,TNFs bind their physiological receptors
+,,,,,,,Assembly of the pre-replicative complex
+,,,,,,,Estrogen signaling pathway
+,,,,,,,positive regulation of developmental growth
+,,,,,,,Cholinergic synapse
+,,,,,,,regulation of secretion by cell
+,,,,,,,peptidyl-asparagine modification
+,,,,,,,HALLMARK_DNA_REPAIR
+,,,,,,,nucleoside monophosphate biosynthetic process
+,,,,,,,positive regulation of interferon-gamma production
+,,,,,,,regulation of protein localization to membrane
+,,,,,,,primary lysosome
+,,,,,,,substantia nigra development
+,,,,,,,HALLMARK_REACTIVE_OXYGEN_SPECIES_PATHWAY
+,,,,,,,regulation of cell killing
+,,,,,,,cytokinesis
+,,,,,,,positive regulation of multicellular organism growth
+,,,,,,,mitochondrial calcium ion homeostasis
+,,,,,,,Signal transduction by L1
+,,,,,,,microtubule cytoskeleton organization
+,,,,,,,vacuolar lumen
+,,,,,,,nucleotide-excision repair
+,,,,,,,negative regulation of ubiquitin-protein transferase activity
+,,,,,,,RHO GTPases activate IQGAPs
+,,,,,,,immune response-regulating signaling pathway
+,,,,,,,Kinesins
+,,,,,,,regulation of glycoprotein biosynthetic process
+,,,,,,,establishment of protein localization to plasma membrane
+,,,,,,,HALLMARK_ALLOGRAFT_REJECTION
+,,,,,,,Cytokine-cytokine receptor interaction
+,,,,,,,"positive regulation of gene expression, epigenetic"
+,,,,,,,glycerophospholipid biosynthetic process
+,,,,,,,"regulation of symbiosis, encompassing mutualism through parasitism"
+,,,,,,,regulation of mononuclear cell proliferation
+,,,,,,,regulation of inflammatory response
+,,,,,,,extrinsic component of cytoplasmic side of plasma membrane
+,,,,,,,Cdc20:Phospho-APC/C mediated degradation of Cyclin A
+,,,,,,,negative regulation of ubiquitin-protein ligase activity involved in mitotic cell cycle
+,,,,,,,substantia nigra development
+,,,,,,,macroautophagy
+,,,,,,,EML4 and NUDC in mitotic spindle formation
+,,,,,,,HALLMARK_TNFA_SIGNALING_VIA_NFKB
+,,,,,,,TNFs bind their physiological receptors
+,,,,,,,peptide receptor activity
+,,,,,,,myeloid cell activation involved in immune response
+,,,,,,,memory
+,,,,,,,RNA Polymerase I Promoter Escape
+,,,,,,,external side of plasma membrane
+,,,,,,,endosome membrane
+,,,,,,,protein localization to plasma membrane
+,,,,,,,Oxidative phosphorylation
+,,,,,,,specific granule lumen
+,,,,,,,Gluconeogenesis
+,,,,,,,regulation of ubiquitin-protein ligase activity involved in mitotic cell cycle
+,,,,,,,telomere maintenance
+,,,,,,,EML4 and NUDC in mitotic spindle formation
+,,,,,,,negative regulation of protein localization to cell periphery
+,,,,,,,vacuolar membrane
+,,,,,,,lamellipodium organization
+,,,,,,,telomere organization
+,,,,,,,1-phosphatidylinositol-3-kinase activity
+,,,,,,,phosphatidylinositol kinase activity
+,,,,,,,HALLMARK_TNFA_SIGNALING_VIA_NFKB
+,,,,,,,plasma membrane organization
+,,,,,,,aminoglycan biosynthetic process
+,,,,,,,regulation of B cell activation
+,,,,,,,Chemokine receptors bind chemokines
+,,,,,,,mitochondrial large ribosomal subunit
+,,,,,,,extrinsic component of plasma membrane
+,,,,,,,Chemokine receptors bind chemokines
+,,,,,,,neuromuscular process
+,,,,,,,regulation of protein localization to cell periphery
+,,,,,,,lytic vacuole membrane
+,,,,,,,organellar large ribosomal subunit
+,,,,,,,Resolution of Sister Chromatid Cohesion
+,,,,,,,regulation of bone resorption
+,,,,,,,myeloid cell activation involved in immune response
+,,,,,,,ficolin-1-rich granule
+,,,,,,,positive regulation of ubiquitin-protein ligase activity involved in regulation of mitotic cell cycle transition
+,,,,,,,Salmonella infection
+,,,,,,,RHO GTPases Activate ROCKs
+,,,,,,,steroid biosynthetic process
+,,,,,,,tissue morphogenesis
+,,,,,,,endosomal part
+,,,,,,,positive regulation of T cell proliferation
+,,,,,,,positive regulation of ubiquitin protein ligase activity
+,,,,,,,myeloid leukocyte activation
+,,,,,,,leukocyte differentiation
+,,,,,,,peptidase complex
+,,,,,,,xenophagy
+,,,,,,,7-methylguanosine mRNA capping
+,,,,,,,cellular response to dexamethasone stimulus
+,,,,,,,Chemokine receptors bind chemokines
+,,,,,,,FCGR3A-mediated IL10 synthesis
+,,,,,,,protein peptidyl-prolyl isomerization
+,,,,,,,Cytokine-cytokine receptor interaction
+,,,,,,,cellular response to glucocorticoid stimulus
+,,,,,,,Formation of TC-NER Pre-Incision Complex
+,,,,,,,cyclic nucleotide binding
+,,,,,,,NOTCH2 Activation and Transmission of Signal to the Nucleus
+,,,,,,,NOTCH3 Activation and Transmission of Signal to the Nucleus
+,,,,,,,regulation of membrane protein ectodomain proteolysis
+,,,,,,,Starch and sucrose metabolism
+,,,,,,,T cell costimulation
+,,,,,,,synaptic vesicle
+,,,,,,,phosphatidylinositol biosynthetic process
+,,,,,,,regulation of B cell activation
+,,,,,,,HALLMARK_INTERFERON_GAMMA_RESPONSE
+,,,,,,,kidney epithelium development
+,,,,,,,negative regulation of ubiquitin protein ligase activity
+,,,,,,,response to amino acid
+,,,,,,,protein localization to membrane
+,,,,,,,negative regulation of TOR signaling
+,,,,,,,autophagy
+,,,,,,,myeloid leukocyte activation
+,,,,,,,regulation of cell killing
+,,,,,,,protein localization to cell periphery
+,,,,,,,cis-trans isomerase activity
+,,,,,,,regulation of mononuclear cell proliferation
+,,,,,,,cadherin binding
+,,,,,,,transcription corepressor activity
+,,,,,,,T cell activation
+,,,,,,,steroid metabolic process
+,,,,,,,myeloid leukocyte activation
+,,,,,,,"RNA polymerase II transcription factor activity, sequence-specific DNA binding"
+,,,,,,,extrinsic component of cytoplasmic side of plasma membrane
+,,,,,,,cell-cell junction organization
+,,,,,,,positive regulation of ubiquitin-protein transferase activity
+,,,,,,,lymphocyte differentiation
+,,,,,,,regulation of glycoprotein biosynthetic process
+,,,,,,,plasma membrane organization
+,,,,,,,organellar ribosome
+,,,,,,,endomembrane system organization
+,,,,,,,T cell costimulation
+,,,,,,,lymphocyte costimulation
+,,,,,,,APC/C:Cdh1 mediated degradation of Cdc20 and other APC/C:Cdh1 targeted proteins in late mitosis/early G1
+,,,,,,,gluconeogenesis
+,,,,,,,cytokine receptor activity
+,,,,,,,regulation of B cell activation
+,,,,,,,protein peptidyl-prolyl isomerization
+,,,,,,,Non-alcoholic fatty liver disease (NAFLD)
+,,,,,,,positive regulation of mononuclear cell proliferation
+,,,,,,,APC/C:Cdc20 mediated degradation of Securin
+,,,,,,,tissue morphogenesis
+,,,,,,,cytokine receptor activity
+,,,,,,,regulation of secretion by cell
+,,,,,,,lymphocyte costimulation
+,,,,,,,second-messenger-mediated signaling
+,,,,,,,HALLMARK_INFLAMMATORY_RESPONSE
+,,,,,,,TNFs bind their physiological receptors
+,,,,,,,establishment of protein localization to endoplasmic reticulum
+,,,,,,,regulation of MAP kinase activity
+,,,,,,,cis-trans isomerase activity
+,,,,,,,primary lysosome
+,,,,,,,negative regulation of protein transport
+,,,,,,,positive regulation of innate immune response
+,,,,,,,glycoprotein metabolic process
+,,,,,,,HALLMARK_INTERFERON_ALPHA_RESPONSE
+,,,,,,,regulation of protein localization to membrane
+,,,,,,,transport vesicle
+,,,,,,,nucleotide-excision repair
+,,,,,,,anchored component of membrane
+,,,,,,,Peptide chain elongation
+,,,,,,,"Ribosome, eukaryotes"
+,,,,,,,Viral mRNA Translation
+,,,,,,,regulation of secretion by cell
+,,,,,,,anchored component of membrane
+,,,,,,,Peptide chain elongation
+,,,,,,,"Ribosome, eukaryotes"
+,,,,,,,Viral mRNA Translation
+,,,,,,,HALLMARK_MTORC1_SIGNALING
+,,,,,,,translational elongation
+,,,,,,,HALLMARK_INTERFERON_ALPHA_RESPONSE
+,,,,,,,regulation of lymphocyte proliferation
+,,,,,,,mitotic cell cycle phase transition
+,,,,,,,Adherens junction
+,,,,,,,glycoprotein biosynthetic process
+,,,,,,,HALLMARK_REACTIVE_OXYGEN_SPECIES_PATHWAY
+,,,,,,,endopeptidase inhibitor activity
+,,,,,,,Golgi stack
+,,,,,,,cadherin binding
+,,,,,,,regulation of vesicle-mediated transport
+,,,,,,,DNA biosynthetic process
+,,,,,,,positive regulation of MAPK cascade
+,,,,,,,regulation of hormone secretion
+,,,,,,,regulation of protein localization to membrane
+,,,,,,,regulation of lymphocyte proliferation
+,,,,,,,cytokinesis
+,,,,,,,protein localization to plasma membrane
+,,,,,,,positive regulation of leukocyte proliferation
+,,,,,,,cyclic nucleotide binding
+,,,,,,,regulation of membrane protein ectodomain proteolysis
+,,,,,,,extrinsic component of plasma membrane
+,,,,,,,negative regulation of protein transport
+,,,,,,,endopeptidase inhibitor activity
+,,,,,,,protein tyrosine kinase binding
+,,,,,,,sister chromatid segregation
+,,,,,,,regulation of innate immune response
+,,,,,,,myeloid cell activation involved in immune response
+,,,,,,,positive regulation of growth
+,,,,,,,lamellipodium organization
+,,,,,,,positive regulation of axon extension
+,,,,,,,cellular response to lipid
+,,,,,,,The role of GTSE1 in G2/M progression after G2 checkpoint
+,,,,,,,cadherin binding
+,,,,,,,positive regulation of cell adhesion
+,,,,,,,neural nucleus development
+,,,,,,,DNA recombination
+,,,,,,,regulation of lymphocyte activation
+,,,,,,,negative regulation of extrinsic apoptotic signaling pathway via death domain receptors
+,,,,,,,positive regulation of MAPK cascade
+,,,,,,,neural nucleus development
+,,,,,,,extrinsic component of cytoplasmic side of plasma membrane
+,,,,,,,response to molecule of bacterial origin
+,,,,,,,protein localization to cell periphery
+,,,,,,,cytokine receptor binding
+,,,,,,,protein complex disassembly
+,,,,,,,protein peptidyl-prolyl isomerization
+,,,,,,,Pyruvate metabolism
+,,,,,,,HALLMARK_INFLAMMATORY_RESPONSE
+,,,,,,,HALLMARK_REACTIVE_OXYGEN_SPECIES_PATHWAY
+,,,,,,,establishment of protein localization to endoplasmic reticulum
+,,,,,,,protein peptidyl-prolyl isomerization
+,,,,,,,HALLMARK_MTORC1_SIGNALING
+,,,,,,,cis-trans isomerase activity
+,,,,,,,response to bacterium
+,,,,,,,T cell activation
+,,,,,,,positive regulation of cell-cell adhesion
+,,,,,,,HALLMARK_IL2_STAT5_SIGNALING
+,,,,,,,cytokine receptor binding
+,,,,,,,regulation of vesicle-mediated transport
+,,,,,,,cis-trans isomerase activity
+,,,,,,,pyridine nucleotide metabolic process
+,,,,,,,transport vesicle
+,,,,,,,Kinesins
+,,,,,,,Cell adhesion molecules (CAMs)
+,,,,,,,"hydrolase activity, acting on glycosyl bonds"
+,,,,,,,positive regulation of leukocyte cell-cell adhesion
+,,,,,,,positive regulation of T cell activation
+,,,,,,,HALLMARK_INFLAMMATORY_RESPONSE
+,,,,,,,regulation of cell division
+,,,,,,,regulation of MAP kinase activity
+,,,,,,,regulation of protein localization to cell periphery
+,,,,,,,negative regulation of ubiquitin-protein transferase activity
+,,,,,,,Processing of DNA double-strand break ends
+,,,,,,,negative regulation of protein transport
+,,,,,,,ficolin-1-rich granule
+,,,,,,,single organismal cell-cell adhesion
+,,,,,,,CDK-mediated phosphorylation and removal of Cdc6
+,,,,,,,cell part morphogenesis
+,,,,,,,Autodegradation of Cdh1 by Cdh1:APC/C
+,,,,,,,response to lipopolysaccharide
+,,,,,,,pyruvate metabolic process
+,,,,,,,Regulation of activated PAK-2p34 by proteasome mediated degradation
+,,,,,,,HALLMARK_INTERFERON_ALPHA_RESPONSE
+,,,,,,,positive regulation of leukocyte proliferation
+,,,,,,,single organismal cell-cell adhesion
+,,,,,,,primary lysosome
+,,,,,,,HALLMARK_TNFA_SIGNALING_VIA_NFKB
+,,,,,,,cell-cell junction organization
+,,,,,,,DNA recombination
+,,,,,,,protein complex localization
+,,,,,,,substantia nigra development
+,,,,,,,G2/M Checkpoints
+,,,,,,,Regulation of ornithine decarboxylase (ODC)
+,,,,,,,Vpu mediated degradation of CD4
+,,,,,,,replication fork
+,,,,,,,extrinsic component of plasma membrane
+,,,,,,,regulation of inflammatory response
+,,,,,,,cellular protein complex disassembly
+,,,,,,,growth factor receptor binding
+,,,,,,,RHO GTPases Activate ROCKs
+,,,,,,,leading edge membrane
+,,,,,,,regulation of glycoprotein biosynthetic process
+,,,,,,,synaptic vesicle
+,,,,,,,cell cycle phase transition
+,,,,,,,plasma membrane organization
+,,,,,,,Autodegradation of the E3 ubiquitin ligase COP1
