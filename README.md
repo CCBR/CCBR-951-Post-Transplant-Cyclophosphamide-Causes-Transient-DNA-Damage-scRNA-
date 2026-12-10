@@ -21,6 +21,15 @@ results/
 Paths are resolved with [`here`](https://here.r-lib.org/) relative to the repository root, so scripts can be
 run from any working directory inside the repo. Put the required `.rds` files in `data/rds/` first.
 
+A metadata-only snapshot of `ccbr951_tscan_so.rds` is included in
+`data/inputs/ccbr951_tscan_so_metadata.csv`. See [data/README.md](data/README.md)
+for the source RDS location and the export command. This snapshot is not a
+replacement for the full Seurat object.
+
+The [preprocessing scripts](preprocessing/README.md) document upstream QC,
+normalization, and TCR integration in NIDAP. The downstream workflow still
+starts from processed inputs and does not run these scripts.
+
 | Script | Inputs | Outputs (`results/`) |
 |---|---|---|
 | `01_pseudobulk.R` | `ccbr951_whole.rds` | `pseudobulk` object in the R session |
