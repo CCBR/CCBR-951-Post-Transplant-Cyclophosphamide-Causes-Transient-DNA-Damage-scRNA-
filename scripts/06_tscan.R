@@ -48,6 +48,9 @@ custom_gene_list <- intersect(custom_gene_list, GeneList)
 
 ## Part I: Trajectory - constructing trajectory path
 
+# Empty factor levels (e.g. Monocyte, unknown) make TSCAN's MST adjacency matrix contain NAs
+so@meta.data[[LABEL]] <- droplevels(as.factor(so@meta.data[[LABEL]]))
+
 Idents(so) <- LABEL
 dimplot <- DimPlot(so)
 sce <- as.SingleCellExperiment(so)
@@ -97,7 +100,7 @@ plot_umap1_trt <- plotUMAP(sce, colour_by = "Treatment_Timepoint") +
     legend.position = "right",
     legend.key.size = unit(1.5, "lines"),
     legend.text = element_text(size = 13),
-    legend.title = element_text("colour_by")
+    legend.title = element_text()
   ) + 
   guides(color = guide_legend(override.aes = list(size = 10))) +
   scale_color_manual(values = custom_colors_trt)
@@ -213,7 +216,8 @@ on.first.path <- !is.na(sce$Pseudotime)
 print(dimplot)
 
 set.seed(1)
-plot(pseudo.all$mst) 
+# pseudo.all is commented out in Part II
+# plot(pseudo.all$mst)
 
 print(plot_tsne1)
 grid.arrange(plot_tsne2, plot_tsne3, ncol = 2)
@@ -244,6 +248,3 @@ if(length(custom_gene_list) > 0)
               center=TRUE,
               main="Expression of genes with increasing pseudotime")
 }
-
-
-return(NULL)

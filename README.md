@@ -18,8 +18,34 @@ results/
 
 ## Running
 
+Run the whole workflow with the master script (Code Ocean: **Set as file to run** on `run`):
+
+```sh
+./run                         # same as: Rscript run_all.R
+CCBR951_STAGES=03a,07 ./run   # run selected stages only
+```
+
+[`run_all.R`](run_all.R) runs each stage in a fresh R session and stops at the first failure
+(`CCBR951_CONTINUE_ON_ERROR=1` to keep going). It writes outputs to `results/` (`/results` on
+Code Ocean) plus per-stage logs, `sessionInfo()` files and `run_summary.tsv` in `results/logs/`.
+It finds `ccbr951_tscan_so_diet.rds` in `data/rds/`, in a Code Ocean data asset under `/data/<asset>/`,
+or via `CCBR951_RDS`. Default stages: `03a`–`03c`, `04a`–`04c`, `06`, `07`.
+`01`/`02` and `05` are disabled because the diet RDS lacks the cells/metadata they need;
+`08` and `09` are not part of the workflow.
+
 Paths are resolved with [`here`](https://here.r-lib.org/) relative to the repository root, so scripts can be
 run from any working directory inside the repo. Put the required `.rds` files in `data/rds/` first.
+
+> **Note — TSCAN Seurat object:** the scRNA-seq scripts that read
+> `ccbr951_tscan_so.rds` (`06`, `07`, `09`) use the **diet** copy,
+> `ccbr951_tscan_so_diet.rds` (3.89 GB; under the 5 GB Code Ocean upload limit).
+> The scripts load `data/rds/ccbr951_tscan_so.rds`, so point that name at the diet file:
+>
+> ```sh
+> ln -s ccbr951_tscan_so_diet.rds data/rds/ccbr951_tscan_so.rds
+> ```
+>
+> See [data/README.md](data/README.md#smaller-tscan-object-for-code-ocean) for how it was made and validated.
 
 A metadata-only snapshot of `ccbr951_tscan_so.rds` is included in
 `data/inputs/ccbr951_tscan_so_metadata.csv`. See [data/README.md](data/README.md)

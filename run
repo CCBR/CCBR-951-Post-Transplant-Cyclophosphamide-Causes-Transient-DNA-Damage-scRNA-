@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Entry point (Code Ocean: "Set as file to run"). Runs the master R workflow.
+set -euo pipefail
+cd "$(dirname "$0")"
+Rscript run_all.R "$@"

@@ -3,7 +3,7 @@ library(here)
 library(Seurat)
 library(dplyr)
 mem.maxVSize(vsize = 60000)
-so <- readRDS(here("data", "rds", "ccbr951_whole.rds"))
+so <- readRDS(here("data", "rds", "ccbr951_tscan_so_diet.rds"))
 so <- subset(so, cells = colnames(so)[so$Vb13_Va8_5 == "TRUE"])
 
 pseudobulk <- as.data.frame.matrix(AverageExpression(so, assays = "SCT",

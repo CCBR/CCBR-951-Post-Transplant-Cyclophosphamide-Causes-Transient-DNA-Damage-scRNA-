@@ -12,7 +12,7 @@ library(ggplot2)
 
 source(here("R", "lorenzCurve_mod.R"))
 
-so <- readRDS(here("data", "rds", "ccbr951_reseq_azimuth.rds"))
+so <- readRDS(here("data", "rds", "ccbr951_tscan_so_diet.rds"))
 
 Idents(so) <- so$cell_interest
 Vb6 <- subset(so, idents = "Vb6")
