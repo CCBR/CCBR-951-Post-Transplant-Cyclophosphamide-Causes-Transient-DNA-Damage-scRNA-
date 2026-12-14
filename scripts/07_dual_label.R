@@ -245,8 +245,8 @@ dualLabeling <- function (object, samples, marker.1, marker.2, marker.1.type = "
     
   # Generate output filename based on marker names and parameter name
   output_prefix <- paste0(parameter_name, "_", marker.1, "_", marker.2)
-  pdf_filename <- here("results", "figures", paste0(output_prefix, ".pdf"))
-  csv_filename <- here("results", "tables", paste0(output_prefix, "_metadata.csv"))
+  pdf_filename <- here::here("results", "figures", paste0(output_prefix, ".pdf"))
+  csv_filename <- here::here("results", "tables", paste0(output_prefix, "_metadata.csv"))
     
   # Save plots to PDF
   pdf(pdf_filename, width = 20, height = 7)
@@ -266,8 +266,8 @@ dualLabeling <- function (object, samples, marker.1, marker.2, marker.1.type = "
 ## User-Defined Template Parameters ##
 ## -------------------------------- ##
 mem.maxVSize(60000)
-so <- readRDS(here("data", "rds", "ccbr951_tscan_so.rds"))
-# meta <- read.csv(here("data", "inputs", "ccbr951_whole_ms_meta_redone.csv"))
+so <- readRDS(here::here("data", "rds", "ccbr951_tscan_so.rds"))
+# meta <- read.csv(here::here("data", "inputs", "ccbr951_whole_ms_meta_redone.csv"))
 
 # so@meta.data$MS_Celltype <- meta$MS_Celltype[match(so@meta.data$Barcode, meta$Barcode)]
 

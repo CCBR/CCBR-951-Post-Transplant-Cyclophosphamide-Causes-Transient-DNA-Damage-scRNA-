@@ -28,8 +28,8 @@ custom_gene_list <- split_values[split_values != ""]
 ## Input SO.
 cat("Reading Seurat Object from dataset: seurat_object.rds\n\n")
 
-so <- readRDS(here("data", "rds", "ccbr951_tscan_so.rds"))
-meta <- read.csv(here("data", "inputs", "vb6_dl_meta.csv"))
+so <- readRDS(here::here("data", "rds", "ccbr951_tscan_so.rds"))
+meta <- read.csv(here::here("data", "inputs", "vb6_dl_meta.csv"))
 
 ## Workaround Dots and Underscores
 RealMetadata <- so@meta.data
@@ -105,7 +105,7 @@ plot_umap1_trt <- plotUMAP(sce, colour_by = "Treatment_Timepoint") +
   guides(color = guide_legend(override.aes = list(size = 10))) +
   scale_color_manual(values = custom_colors_trt)
 
-ggsave(here("results", "figures", "UMAP_trt_hi_res.png"), plot_umap1_trt, width = 12, height = 10, dpi = 800)
+ggsave(here::here("results", "figures", "UMAP_trt_hi_res.png"), plot_umap1_trt, width = 12, height = 10, dpi = 800)
 
 print(plot_umap1_trt)
 
@@ -128,7 +128,7 @@ plot_umap1_celltype <- plotUMAP(sce, colour_by = "MS_Celltype") +
   guides(color = guide_legend(override.aes = list(size = 10))) +
   scale_color_manual(values = custom_colors_celltype)
 
-ggsave(here("results", "figures", "UMAP_celltype_hi_res.png"), plot_umap1_celltype, width = 12, height = 10, dpi = 800)
+ggsave(here::here("results", "figures", "UMAP_celltype_hi_res.png"), plot_umap1_celltype, width = 12, height = 10, dpi = 800)
 
 plot_tsne1_celltype <- plotTSNE(sce, colour_by = "MS_Celltype") + 
   geom_line(data = line.data, mapping = aes(x = tSNE_1, y = tSNE_2, group = edge)) +
@@ -145,7 +145,7 @@ plot_tsne1_celltype <- plotTSNE(sce, colour_by = "MS_Celltype") +
   guides(color = guide_legend(override.aes = list(size = 10))) +
   scale_color_manual(values = custom_colors_celltype)
 
-ggsave(here("results", "figures", "TSNE_celltype_hi_res.png"), plot_tsne1_celltype, width = 12, height = 10, dpi = 800)
+ggsave(here::here("results", "figures", "TSNE_celltype_hi_res.png"), plot_tsne1_celltype, width = 12, height = 10, dpi = 800)
 
 
 #plot_umap1_timepoint <- plotUMAP(sce, colour_by="Timepoint") + geom_line(data=line.data.umap, mapping=aes(x=UMAP_1, y=UMAP_2, group=edge)) + theme(text = element_text#(size = 10), axis.text = element_text(size = 15))

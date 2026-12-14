@@ -2,14 +2,14 @@ library(here)
 libs <- c("limma","ggplot2","edgeR","stringr","sva","gridExtra","reshape2","grid","gtable","dplyr","tibble","tidyr")
 lapply(libs, require, character.only = TRUE)
 
-if (!exists("pseudobulk")) source(here("scripts", "01_pseudobulk.R"))
+if (!exists("pseudobulk")) source(here::here("scripts", "01_pseudobulk.R"))
 
 counts_matrix <- pseudobulk
 colnames(counts_matrix) <- gsub("[\\.|-]","_",colnames(counts_matrix))
 colnames(counts_matrix) <- gsub("FALSE","CD4",colnames(counts_matrix))
 colnames(counts_matrix) <- gsub("TRUE","Treg",colnames(counts_matrix))
 
-sample_metadata <- read.csv(here("data", "inputs", "T4c_dlmeta.csv")) 
+sample_metadata <- read.csv(here::here("data", "inputs", "T4c_dlmeta.csv"))
 sample_metadata$sample <- paste0(sample_metadata$orig_ident,"_",sample_metadata$Foxp3_Cd25)
 sample_metadata$sample <- gsub("false","CD4",sample_metadata$sample)
 sample_metadata$sample <- gsub("true","Treg",sample_metadata$sample)
@@ -259,4 +259,4 @@ grid.draw(table2)
 
 #return(finalres)
 
-write.csv(finalres, here("results", "tables", "T4C_limma_DEG_results.csv"), row.names = FALSE)
+write.csv(finalres, here::here("results", "tables", "T4C_limma_DEG_results.csv"), row.names = FALSE)

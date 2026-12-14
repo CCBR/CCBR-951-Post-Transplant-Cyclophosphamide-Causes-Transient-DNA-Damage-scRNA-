@@ -16,8 +16,8 @@ library(grid)
 ## -------------------------------- ##
 ## -------- Main Loop -------- ##
 
-df.orig <- read.csv(here("data", "inputs", "T4C_limma_DEG_results.csv"))
-genesmat <- read.csv(here("data", "inputs", "T4C_limma_DEG_results.csv"))
+df.orig <- read.csv(here::here("data", "inputs", "T4C_limma_DEG_results.csv"))
+genesmat <- read.csv(here::here("data", "inputs", "T4C_limma_DEG_results.csv"))
 
 # Which significance column to use per contrast: "pval" (raw) or "adjpval" (FDR)
 stattype <- "pval"
@@ -318,7 +318,7 @@ for (contrast in contrasts) {
     Plots[[contrast]] <- p
   }
   
-  out_dir <- here("results", "figures", "volcanoes_T4C")
+  out_dir <- here::here("results", "figures", "volcanoes_T4C")
   dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
   filename <- file.path(out_dir, paste0("volc_",contrast,".png"))
     ggsave(filename,

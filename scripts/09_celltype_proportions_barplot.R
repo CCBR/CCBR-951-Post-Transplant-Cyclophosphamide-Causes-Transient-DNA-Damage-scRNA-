@@ -32,7 +32,7 @@ celltype_colors <- c(
 )
 
 # Requires the Seurat object with MS_Celltype_1 created by 08_pseudotime_cytotoxic.R
-if (!exists("so") || !"MS_Celltype_1" %in% colnames(so@meta.data)) source(here("scripts", "08_pseudotime_cytotoxic.R"))
+if (!exists("so") || !"MS_Celltype_1" %in% colnames(so@meta.data)) source(here::here("scripts", "08_pseudotime_cytotoxic.R"))
 
 prop_df <- so@meta.data %>%
   mutate(Treatment_Timepoint = factor(Treatment_Timepoint, levels = timepoint_order)) %>%
@@ -53,4 +53,4 @@ g <- ggplot(prop_df, aes(x = Treatment_Timepoint, y = prop, fill = MS_Celltype_1
 
 # print(g)
 
-ggsave(here("results", "figures", "MS_Celltype_Proportions_Barplot.pdf"), g, width = 8, height = 6)
+ggsave(here::here("results", "figures", "MS_Celltype_Proportions_Barplot.pdf"), g, width = 8, height = 6)

@@ -10,14 +10,14 @@ library(ggplot2)
 # BiocManager::install("ggtree")
 # BiocManager::install("LymphoSeq")
 
-source(here("R", "lorenzCurve_mod.R"))
+source(here::here("R", "lorenzCurve_mod.R"))
 
-so <- readRDS(here("data", "rds", "ccbr951_tscan_so_diet.rds"))
+so <- readRDS(here::here("data", "rds", "ccbr951_tscan_so_diet.rds"))
 
 Idents(so) <- so$cell_interest
 Vb6 <- subset(so, idents = "Vb6")
 
-Idents(Vb6) <- Vb6$Likely_CellType
+Idents(Vb6) <- Vb6$MS_Celltype
 
 library(LymphoSeq)
 TCRB.path <- system.file("extdata", "TCRB_sequencing", package = "LymphoSeq")
@@ -140,7 +140,7 @@ for (cell_type in cell_types) {
     lorenzCurve_mod(samples = names(productive.TRB.aa), 
                     list = productive.TRB.aa) + scale_color_manual(values = custom_colors_trt)
   
-  ggsave(here("results", "figures", paste0("lorenz_", tolower(gsub("_", "", cell_type)), "_hi_res.png")), lorenz_curv, width = 12, height = 10, dpi = 800)
+  ggsave(here::here("results", "figures", paste0("lorenz_", tolower(gsub("_", "", cell_type)), "_hi_res.png")), lorenz_curv, width = 12, height = 10, dpi = 800)
   
   topSeqsPlot(list = productive.TRB.aa, top = 20)
   

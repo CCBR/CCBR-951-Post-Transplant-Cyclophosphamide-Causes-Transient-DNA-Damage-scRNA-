@@ -33,8 +33,18 @@ or via `CCBR951_RDS`. Default stages: `03a`–`03c`, `04a`–`04c`, `06`, `07`.
 `01`/`02` and `05` are disabled because the diet RDS lacks the cells/metadata they need;
 `08` and `09` are not part of the workflow.
 
+Input CSVs are read from `data/inputs/` beside the master script, falling back
+to `/data/inputs` on Code Ocean if the repository input directory is absent.
+For another data-asset layout, set `CCBR951_INPUTS` to the directory containing
+the CSVs, for example `export CCBR951_INPUTS=/data/inputs` in the capsule's run
+script before invoking `Rscript`. File names are case-sensitive, including
+`T4C_limma_DEG_results.csv`. The temporary working directory printed by `here()`
+contains links to these inputs; the files are not copied there.
+
 Paths are resolved with [`here`](https://here.r-lib.org/) relative to the repository root, so scripts can be
 run from any working directory inside the repo. Put the required `.rds` files in `data/rds/` first.
+Scripts call `here::here()` explicitly because packages such as `plyr` export a
+different `here()` function that can mask the path helper.
 
 > **Note — TSCAN Seurat object:** the scRNA-seq scripts that read
 > `ccbr951_tscan_so.rds` (`06`, `07`, `09`) use the **diet** copy,
@@ -77,6 +87,68 @@ starts from processed inputs and does not run these scripts.
 - `03a` and `03b` both read the T4C limma results and differ only in plot styling.
 - `05_clonotype_diversity.R` reads LymphoSeq's bundled example TCRB/IGH data via `system.file()`, not CCBR951 repertoire data.
 - `04c` originally wrote to the same file name as `04b`; it now writes `ccbr951_vb6_l2p_all_pathways.png`.
+
+## R environment
+
+[`renv.lock`](renv.lock) pins the Biowulf environment the master workflow was verified with
+(R 4.6.1, Bioconductor 3.23, including `l2p`/`l2psupp` 0.0-14 from
+[CCBR/l2p](https://github.com/CCBR/l2p) at commit `ab389bc`). Restore it with:
+
+```r
+install.packages("renv")
+renv::restore(lockfile = "renv.lock", prompt = FALSE)
+```
+
+### Code Ocean (R 4.5.1)
+
+Select the R 4.5.1 starter image and use [`renv.codeocean.lock`](renv.codeocean.lock),
+which targets R 4.5.1 and Bioconductor 3.22. Do not use the Biowulf lockfile in this
+image; `renv` restores packages, not R itself.
+
+Both lockfiles include TSCAN and the optional clonotype-analysis dependencies:
+`LymphoSeq`, `LymphoSeqDB`, `ineq`, and their transitive dependencies (including
+`ggtree` and `msa`). Installing these does not enable script `05` or supply its
+missing cell annotations; it remains disabled in the default workflow.
+After a lockfile update, replace the copy in the capsule's environment build
+context and rebuild the environment.
+
+The build-time postInstall script cannot access `/code` or `/data`.
+Include `renv.codeocean.lock` in the capsule's **environment build context** and
+add these lines to the Dockerfile before the existing `RUN /postInstall`.
+The Ubuntu 22.04 image needs the GLPK and WebP runtime libraries for `igraph`
+and `ragg`:
+
+```dockerfile
+RUN apt-get update && apt-get install -y --no-install-recommends libglpk40 libwebpmux3
+COPY renv.codeocean.lock /opt/ccbr951/renv.lock
+```
+
+In postInstall, restore into the image's site library so fresh R sessions can
+find the packages without activating a project-specific library:
+
+```sh
+#!/usr/bin/env bash
+set -euo pipefail
+export RENV_CONFIG_CACHE_ENABLED=FALSE
+Rscript --vanilla -e '
+if (getRversion() != "4.5.1") stop("Use the Code Ocean R 4.5.1 starter image.")
+install.packages("renv", repos = "https://cloud.r-project.org")
+options(renv.http.useragent = paste0("R/", getRversion(), " ", getOption("HTTPUserAgent")))
+renv::restore(project = "/opt/ccbr951", lockfile = "/opt/ccbr951/renv.lock",
+              library = .libPaths()[1], prompt = FALSE)
+'
+```
+
+Keep the environment copy of the lockfile synchronized with the repository copy.
+Custom Dockerfile editing may disable Code Ocean's graphical environment editor;
+coordinate with the capsule administrator if needed. The lockfile was clean-restored
+and all eight workflow stages passed locally using the same Code Ocean starter image
+via Apptainer. The managed capsule build still needs to be verified in Code Ocean.
+
+Regenerate each lockfile from its matching R and package environment. Run
+`Rscript scripts/snapshot_renv.R` for Biowulf, or
+`RENV_PATHS_LOCKFILE=renv.codeocean.lock Rscript scripts/snapshot_renv.R`
+for Code Ocean.
 
 ## R packages
 

@@ -15,7 +15,7 @@ if (!identical(rownames(metadata), colnames(so))) {
   stop("Metadata row names do not match the Seurat cell barcodes.")
 }
 
-output <- here("data", "inputs", "ccbr951_tscan_so_metadata.csv")
+output <- here::here("data", "inputs", "ccbr951_tscan_so_metadata.csv")
 write.csv(metadata, output, row.names = TRUE)
 exported <- read.csv(output, row.names = 1, check.names = FALSE)
 if (!identical(dim(exported), dim(metadata)) ||

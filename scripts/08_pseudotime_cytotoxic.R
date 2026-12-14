@@ -26,8 +26,8 @@ custom_gene_list <- split_values[split_values != ""]
 ## Input SO.
 cat("Reading Seurat Object from dataset: seurat_object.rds\n\n")
 
-so <- readRDS(here("data", "rds", "ccbr951_tscan_so.rds"))
-meta_to_append <- read.csv(here("data", "inputs", "Cytotoxic_DL_Cd4_Cd8a_metadata.csv"), row.names = 1)
+so <- readRDS(here::here("data", "rds", "ccbr951_tscan_so.rds"))
+meta_to_append <- read.csv(here::here("data", "inputs", "Cytotoxic_DL_Cd4_Cd8a_metadata.csv"), row.names = 1)
 
 ## Workaround Dots and Underscores
 RealMetadata <- so@meta.data
@@ -143,7 +143,7 @@ plot_tsne1_celltype <- plotTSNE(sce, colour_by = "MS_Celltype_1") +
   scale_color_manual(values = custom_colors)
 
 # Save plot as PDF
-ggsave(here("results", "figures", "TSNE_celltype_hi_res.pdf"), plot_tsne1_celltype, width = 8, height = 6)
+ggsave(here::here("results", "figures", "TSNE_celltype_hi_res.pdf"), plot_tsne1_celltype, width = 8, height = 6)
 
 pseudo.mnn <- TSCAN::quickPseudotime(sce, use.dimred="PCA", with.mnn=TRUE, start = "Naive")
 mnn.pseudo <- averagePseudotime(pseudo.mnn$ordering)
@@ -176,4 +176,4 @@ other_layer_idx <- setdiff(seq_along(plot_tsne3$layers), text_layer_idx)
 plot_tsne3$layers <- plot_tsne3$layers[c(other_layer_idx, text_layer_idx)]
 
 # Save pseudotime plot as PDF
-ggsave(here("results", "figures", "TSCAN_pseudotime_hi_res.pdf"), plot_tsne3, width = 8, height = 6)
+ggsave(here::here("results", "figures", "TSCAN_pseudotime_hi_res.pdf"), plot_tsne3, width = 8, height = 6)

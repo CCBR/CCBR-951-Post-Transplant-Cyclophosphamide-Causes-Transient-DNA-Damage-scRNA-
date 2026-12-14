@@ -14,7 +14,7 @@ library("plyr")
 ## -------------------------------- ##
 
 #Primary Inputs:
-deg_table = read.csv(here("data", "inputs", "Vb6_limma_DEG_results.csv"))
+deg_table = read.csv(here::here("data", "inputs", "Vb6_limma_DEG_results.csv"))
 colnames(deg_table) <- gsub("\\.","-",colnames(deg_table))
 
 #Basic Parameters:
@@ -49,8 +49,8 @@ pathway_size_limit = 500
 p_value_limit = 0.05
 use_fdr_for_significance = FALSE
 
-irrelevant_paths <- read.csv(here("data", "inputs", "irrelevant_paths.csv"))
-l2p_multi_80_sigpaths <- read.csv(here("data", "inputs", "l2p_multi_80_sigpaths.csv"))
+irrelevant_paths <- read.csv(here::here("data", "inputs", "irrelevant_paths.csv"))
+l2p_multi_80_sigpaths <- read.csv(here::here("data", "inputs", "l2p_multi_80_sigpaths.csv"))
 
 keep_paths <- unique(irrelevant_paths$keep[!is.na(irrelevant_paths$keep)])
 full_paths <- unique(l2p_multi_80_sigpaths$pathway_name)
@@ -459,7 +459,7 @@ if(plot_bubble_size %in% c("pval","fdr")){
 
 #print(g)
 #return(pathall)
-ggsave(here("results", "figures", "ccbr951_vb6_l2p_all.png"),g,dpi = 800, width = 25, height = 26)
+ggsave(here::here("results", "figures", "ccbr951_vb6_l2p_all.png"),g,dpi = 800, width = 25, height = 26)
 
 
 

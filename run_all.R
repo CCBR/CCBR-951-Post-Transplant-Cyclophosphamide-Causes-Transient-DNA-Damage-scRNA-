@@ -10,6 +10,7 @@
 #
 # Optional environment variables:
 #   CCBR951_RDS                path to ccbr951_tscan_so_diet.rds
+#   CCBR951_INPUTS             directory containing input CSVs
 #   CCBR951_RESULTS            results directory (default: /results on Code Ocean, else ./results)
 #   CCBR951_STAGES             comma-separated script prefixes to run instead of the defaults, e.g. "03a,07"
 #   CCBR951_CONTINUE_ON_ERROR  set to 1 to run remaining stages after a failure
@@ -51,6 +52,18 @@ if (nzchar(sel)) {
 missing_scripts <- setdiff(stages, all_scripts)
 if (length(missing_scripts)) stop("Missing scripts: ", paste(missing_scripts, collapse = ", "))
 
+inputs <- Sys.getenv("CCBR951_INPUTS")
+if (!nzchar(inputs)) {
+  candidates <- file.path(root, "data", "inputs")
+  if (on_code_ocean) candidates <- c(candidates, "/data/inputs")
+  inputs <- candidates[dir.exists(candidates)][1]
+}
+if (is.na(inputs) || !dir.exists(inputs)) {
+  stop("Input CSV directory not found. Put CSVs in data/inputs/ (or /data/inputs on Code Ocean), ",
+       "or set CCBR951_INPUTS to their directory.")
+}
+inputs <- normalizePath(inputs, mustWork = TRUE)
+
 results <- Sys.getenv("CCBR951_RESULTS",
                       if (on_code_ocean) "/results" else file.path(root, "results"))
 for (d in c("figures", "tables", "logs")) dir.create(file.path(results, d), recursive = TRUE, showWarnings = FALSE)
@@ -77,7 +90,9 @@ dir.create(file.path(work, "data", "rds"), recursive = TRUE)
 file.create(file.path(work, ".here"))
 file.symlink(file.path(root, "scripts"), file.path(work, "scripts"))
 file.symlink(file.path(root, "R"), file.path(work, "R"))
-file.symlink(file.path(root, "data", "inputs"), file.path(work, "data", "inputs"))
+if (!file.symlink(inputs, file.path(work, "data", "inputs"))) {
+  stop("Cannot link input CSV directory: ", inputs)
+}
 file.symlink(results, file.path(work, "results"))
 for (f in rds_files) file.symlink(normalizePath(f), file.path(work, "data", "rds", basename(f)))
 if (!is.na(diet) && file.exists(diet)) {
@@ -94,6 +109,7 @@ rscript <- file.path(R.home("bin"), "Rscript")
 continue_on_error <- Sys.getenv("CCBR951_CONTINUE_ON_ERROR") == "1"
 
 cat("CCBR951 workflow\n  code:    ", root, "\n  results: ", results,
+    "\n  inputs:  ", inputs,
     "\n  RDS:     ", if (is.na(diet)) "(not needed)" else diet,
     "\n  stages:  ", paste(stages, collapse = ", "), "\n\n", sep = "")
 
